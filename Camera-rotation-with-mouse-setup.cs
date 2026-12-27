@@ -25,6 +25,9 @@
 
             // Clamp vertical look so you can't flip upside down
             Vector3 camRot = _camera.Rotation;
+
+            // make sure you make float variables : "cameraDownLock" and "cameraUpLock"
             camRot.X = Mathf.Clamp(camRot.X, Mathf.DegToRad(cameraDownLock), Mathf.DegToRad(cameraUpLock));
+            
             _camera.Rotation = camRot;
         }
